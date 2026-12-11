@@ -3,7 +3,7 @@ name: node-problem-detector
 description: Runs node-problem-detector on every node to report kernel problems
   as node conditions and events
 type: application
-version: 0.1.1
+version: 0.1.2
 appVersion: "v1.37.0"
 sources:
   - https://github.com/nscaledev/node-problem-detector-chart
